@@ -14,6 +14,13 @@ class Program
 {
     static void Main(string[] args)
     {
-        
-    }
+        string[] gameTitles = { "Abiotic Factor", "Tekken2", "RatchetAndClank", "CompanyOfHeroes", "Left4Dead" };
+
+        int[] minutesPlayed = { 400, 0, 20, 80, 800 };
+
+        for(int i = 0; i < gameTitles.Length; i++)
+        {
+			Console.WriteLine(gameTitles[i] + " - " + minutesPlayed[i]);
+		}
+	}
 }
